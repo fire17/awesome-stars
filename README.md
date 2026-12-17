@@ -683,6 +683,8 @@
 
 ## Python 
 
+- [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) - The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk to your computer. A decision model picks each action,Deixi
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 - [Steelman-Labs/dexter](https://github.com/Steelman-Labs/dexter) - Steelman Labs Dexter-1: a visual-language-action model for computer use
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous Hacking Agent for Red Team
 - [hindsightai/hindsight](https://github.com/hindsightai/hindsight) - Hindsight: Agent Memory That Learns
@@ -975,7 +977,7 @@
 - [ESPARGOS/pyespargos](https://github.com/ESPARGOS/pyespargos) - The python library for the ESPARGOS digital phased array
 - [michelle123lam/lloom](https://github.com/michelle123lam/lloom) - Concept Induction: Analyzing Unstructured Text with High-Level Concepts Using LLooM (CHI 2024 paper). LLooM automatically surfaces high-level concepts to analyze unstructured text.
 - [Zyphra/Zonos](https://github.com/Zyphra/Zonos) - Zonos-v0.1 is a leading open-weight text-to-speech model trained on more than 200k hours of varied multilingual speech, delivering expressiveness and quality on par with—or even surpassing—top TTS pro
-- [agno-agi/agno](https://github.com/agno-agi/agno) - The self-managing agent platform
+- [agno-agi/agno](https://github.com/agno-agi/agno) - The proactive agent platform
 - [simplescaling/s1](https://github.com/simplescaling/s1) - s1: Simple test-time scaling
 - [Ikaros-521/AI-Vtuber](https://github.com/Ikaros-521/AI-Vtuber) - AI Vtuber是一个由 【ChatterBot/ChatGPT/claude/langchain/chatglm/text-gen-webui/闻达/千问/kimi/ollama】 驱动的虚拟主播【Live2D/UE/xuniren】，可以在 【Bilibili/抖音/快手/微信视频号/拼多多/斗鱼/YouTube/twitch/TikTok】 直播中与观众实时互动 或 直接在本地进行聊天。它
 - [dnhkng/GLaDOS](https://github.com/dnhkng/GLaDOS) - This is the Personality Core for GLaDOS, the first steps towards a real-life implementation of the AI from the Portal series by Valve.
@@ -1593,6 +1595,8 @@
 
 ## Swift 
 
+- [nafisfaysal/OpenSkydive](https://github.com/nafisfaysal/OpenSkydive) - An open-source alternative to OpenAI Skydive for macOS. Control your desktop by voice or text. Run locally with Apple Intelligence, Qwen, or Ollama, or connect OpenAI, Claude, or Gemini
+- [carbongotfound/altitude](https://github.com/carbongotfound/altitude) - Open-source, local-first computer-use assistant for macOS. It sees your screen and clicks and types for you. Works with Claude Code, Codex, Ollama, LM Studio and any API.
 - [umarz317/WatchPointer](https://github.com/umarz317/WatchPointer) - Use your Apple Watch as a pointer for your Mac. Point to move, tap to click, hold to drag.
 - [musubipapi/airpointer](https://github.com/musubipapi/airpointer) - 
 - [drumih/turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) - Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook
@@ -1652,6 +1656,9 @@
 
 ## TypeScript 
 
+- [davis7dotsh/river](https://github.com/davis7dotsh/river) - the sane way to work with ai agent streams (type safety and stream resuming out of the box)
+- [davis7dotsh/better-context](https://github.com/davis7dotsh/better-context) - A better way to get up to date context on libraries/technologies in your projects
+- [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive) - Open-source Skydive alternative: a voice and screen desktop agent for Linux, macOS, and Windows. Gemini Live, OpenAI Realtime, OpenRouter, local Whisper. TypeScript + Electron.
 - [router-for-me/EasyCLIProxyAPI](https://github.com/router-for-me/EasyCLIProxyAPI) - A desktop GUI for CLIProxyAPI and a tool for automatically configuring popular AI agents.
 - [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) - The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol
 - [thesysdev/openui](https://github.com/thesysdev/openui) - The Open Standard for Generative UI
